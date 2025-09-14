@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs & Caches
+*.log
+*.out
+*.err
+*.DS_Store
+*.cache/
+.cache
+wandb/
+
+# YOLOv8 Training Outputs
+runs/
+weights/
+labels.cache
+
+# Dataset
+dataset/

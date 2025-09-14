@@ -1,0 +1,10 @@
+ultralytics
+opencv-python
+torch
+torchvision
+numpy==1.26.4
+pandas
+matplotlib
+paddleocr==2.6.1.0
+imgaug==0.4.0
+paddlepaddle==2.6.1
